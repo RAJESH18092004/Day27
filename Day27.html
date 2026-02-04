@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    //TASK 1
+    console.log("TASK 1")
+    let arr1=[1,2,3,4,5];
+    let [a,b,c,d,e]=arr1;
+    console.log(a);
+    console.log(e);
+
+    // TASK 2
+     console.log("TASK 2")
+    let arr2=[100,200,300];
+    console.log([a,,b]);
+    
+    //TASK 3
+     console.log("TASK 3")
+    let arr3=[1,2,3,4,5];
+    let [n,...rest]=arr3;
+    console.log(n,rest);
+
+    // TASK 4
+     console.log("TASK 4");
+     let a2=[1,2];
+     let b2=[3,4];
+     console.log(...a2,...b2);
+
+    //  TASK 5
+     console.log("TASK 5")
+     let arr4=[10,20,30];
+     let[...para]=arr4;
+     console.log(...para);
+    
+    // TASK 6
+    console.log("TASK 6")
+    let product={
+        id:1,
+        name:"Mobile",
+        price:15000
+    };
+    let{name,price}=product;
+    console.log(name);
+    console.log(price);
+
+    // TASK 7
+     console.log("TASK 7")
+     let user={name1:"Raj",age:25};
+     let{name1:fulfill}=user;
+     console.log(fulfill);
+    
+    // TASK 8
+     console.log("TASK 8")
+     let student={
+        marks:{
+            math:95,
+            science:90
+        }
+     };
+     let {marks:{math,science}}=student;
+     console.log(math,science);
+
+    //  TASK 9
+    console.log("TASK 9")
+    function show(obj){
+        console.log(obj.name,obj.age);
+    }
+    show({name:"India",age:28});
+
+    // TASK 10
+    console.log("TASK 10");
+    let arr5=[10,20,30,40,50];
+    arr5.shift();
+    arr5.unshift(100,200);
+    console.log(arr5);
+</script>
+</body>
+</html>
